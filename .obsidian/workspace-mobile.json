@@ -27,8 +27,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "26-12-15 周二.md",
-                "mode": "source",
+                "file": "02-日志/学习/大学数学/日总结/26-12-15 周二.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -118,7 +118,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "26-12-15 周二.md",
+            "file": "02-日志/学习/大学数学/日总结/26-12-15 周二.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -159,12 +159,23 @@
           "icon": "lucide-list",
           "title": "大纲"
         }
+      },
+      {
+        "id": "fce2afdab30ebcdb",
+        "type": "leaf",
+        "state": {
+          "type": "git-view",
+          "state": {},
+          "icon": "git-pull-request",
+          "title": "Source Control"
+        }
       }
     ],
-    "currentTab": 0
+    "currentTab": 3
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -176,7 +187,7 @@
   },
   "active": "6719e5ae087ca120",
   "lastOpenFiles": [
-    "26-12-15 周二.md",
+    "02-日志/学习/大学数学/日总结/26-12-15 周二.md",
     "02-日志/学习/大学数学/日总结/26-12-13 星期日.md",
     "02-日志/学习/大学数学/日总结/26-11-09 星期一.md",
     "02-日志/影视/电影/雨中曲.md",
